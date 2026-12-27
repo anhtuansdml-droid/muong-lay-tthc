@@ -1,8 +1,8 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQk2DNzNnpsDR4wTrzBjoy7aKtDKDeubqvnyBdlJstAzxobagxsvSo8kJX2TI9dXHlBMbUjO2htStuw/pub?gid=226385689&single=true&output=csv",
   "province": "Điện Biên",
-  "updated_at": "2026-12-27T01:28:25.496392+00:00",
-  "count": 21948,
+  "updated_at": "2026-12-27T08:45:49.480216+00:00",
+  "count": 21901,
   "headers": [
     "STT",
     "MaTTHC",
@@ -18,7 +18,7 @@
     "CapThucHien",
     "Citizen URL",
     "Cơ quan công bố",
-    "Cập nhật lúc 11:00:06 ngày 20/12/2026"
+    "Cập nhật lúc 15:05:24 ngày 27/12/2026"
   ],
   "sync_status": "success"
 }
